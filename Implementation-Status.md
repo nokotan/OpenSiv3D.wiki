@@ -27,7 +27,7 @@
 | :--: | :--: | :--: |
 | Embedded Font | ✅ | |
 | Emoji | ✅ | |
-| System Fonts | ❌ | |
+| System Fonts | 🚫 | |
 | Web Fonts | ❌ | (Web Extension) |
 
 # Audio
