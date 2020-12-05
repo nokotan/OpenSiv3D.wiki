@@ -76,4 +76,5 @@
 | Text-To-Speech | ❌ | |
 | MessageBox | ✅ | Just Calls `window.alert` or `window.confirm` |
 | ClipBoard | ❌ | |
+| Network | ❌ | |
 | Siv3D Scripts | ✅ | |
