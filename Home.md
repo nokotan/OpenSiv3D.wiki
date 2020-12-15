@@ -1,4 +1,4 @@
-** Also Check: [OpenSiv3D for Web Project Site](https://siv3d.kamenokosoft.com) **
+**Also Check: [OpenSiv3D for Web Project Site](https://siv3d.kamenokosoft.com)**
 
 ![demo.gif](https://github.com/Siv3D/OpenSiv3D/raw/master/doc/images/demo.gif)
 
