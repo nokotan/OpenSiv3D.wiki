@@ -36,9 +36,9 @@
 
 | Format Name | Status | Remarks |
 | :--: | :--: | :--: |
-| Wave | ❔ | |
+| Wave | ✅ | |
 | MP3 | ❌ | |
-| AAC | ❌ | |
+| AAC | 🚧 | |
 | Ogg | ❔ | |
 
 # Input Devices
