@@ -55,7 +55,7 @@
 | Feature Name | Status | Remarks |
 | :--: | :--: | :--: |
 | WebCamera | ✅ | Restricts: Fixed Resolution (640x480) |
-| Microphone | ❌ | |
+| Microphone | 🚧 | |
 | CPU Feature Detection | 🚫 | |
 | Power-Status | 🚫 | Depends Deprecated API: [Battery Status API](https://developer.mozilla.org/ja/docs/Web/API/Battery_Status_API)|
 
@@ -74,7 +74,7 @@
 | :--: | :--: | :--: |
 | Notification | ❌ | |
 | Text-To-Speech | ❌ | |
-| MessageBox | ✅ | Just Calls `window.alert` or `window.confirm` |
+| MessageBox | 🚧 | Just Calls `window.alert` or `window.confirm` |
 | ClipBoard | ❌ | |
 | Network | ❌ | |
 | Siv3D Scripts | ✅ | |
