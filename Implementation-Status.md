@@ -37,8 +37,8 @@
 | Format Name | Status | Remarks |
 | :--: | :--: | :--: |
 | Wave | ✅ | |
-| MP3 | ❌ | |
-| AAC | 🚧 | |
+| MP3 | 🚧 | Use `s3d::Platform::WebAudioProcessing::DecodeAudioFromFile`. |
+| AAC | 🚧 | Use `s3d::Platform::WebAudioProcessing::DecodeAudioFromFile`. Can be enabled by building manually |
 | Ogg | ✅ | |
 
 # Input Devices
