@@ -65,7 +65,7 @@
 | On-Memory Files ([MEMFS](https://emscripten.org/docs/api_reference/Filesystem-API.html#filesystem-api-idbfs)) | ✅ | Restricts: Flushed All Files on Reload (Web Extension) |
 | [Indexed DataBase](https://developer.mozilla.org/ja/docs/Web/API/IndexedDB_API) ([IDBFS](https://emscripten.org/docs/api_reference/Filesystem-API.html#filesystem-api-idbfs)) | ❌ | |
 | File Dialogs | 🚧 | |
-| File Drag & Drop | ❌ | |
+| File Drag & Drop | 🚧 | |
 
 # Text Input/Output
 
