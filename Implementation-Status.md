@@ -28,7 +28,6 @@
 | Embedded Font | ✅ | |
 | Emoji | ✅ | |
 | System Fonts | 🚫 | |
-| Web Fonts | ❌ | (Web Extension) |
 
 # Audio
 
@@ -57,7 +56,7 @@
 | WebCamera | ✅ | Restricts: Fixed Resolution (640x480) |
 | Microphone | 🚧 | |
 | CPU Feature Detection | 🚫 | |
-| Power-Status | 🚫 | Depends Deprecated API: [Battery Status API](https://developer.mozilla.org/ja/docs/Web/API/Battery_Status_API)|
+| Power-Status | 🚫 | Depends on Deprecated API: [Battery Status API](https://developer.mozilla.org/ja/docs/Web/API/Battery_Status_API)|
 
 # File System
 
@@ -68,13 +67,21 @@
 | File Dialogs | 🚧 | |
 | File Drag & Drop | ❌ | |
 
+# Text Input/Output
+
+| Feature Name | Status | Remarks |
+| :--: | :--: | :--: |
+| Text Input Basic Support | ✅ | |
+| IME Basic Support | ❌ | Uses synchronization with `HTMLInputElement` |
+| IME Candidate | 🚫 | |
+| Text-To-Speech | ❌ | |
+
 # Misc
 
 | Feature Name | Status | Remarks |
 | :--: | :--: | :--: |
 | Notification | ❌ | |
-| Text-To-Speech | ❌ | |
 | MessageBox | 🚧 | Just Calls `window.alert` or `window.confirm` |
 | ClipBoard | ❌ | |
-| Network | ❌ | |
+| Network | ❌ | Depends on **WebSocket**, which not supports P2P communication. |
 | Siv3D Scripts | ✅ | |
