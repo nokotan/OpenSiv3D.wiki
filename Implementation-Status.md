@@ -47,7 +47,10 @@
 | Keyboard | ✅ | |
 | Mouse | ✅ | |
 | Multi-touch | 🚧 | Supports as Mouse Emulation |
-| GamePad | ❌ | |
+| GamePad | 🚧 | No Support for POV |
+| XInput | 🚫 | |
+| JoyCon | 🚫 | |
+| ProCon | 🚫 | |
 
 # HW Features
 
@@ -72,7 +75,7 @@
 | Feature Name | Status | Remarks |
 | :--: | :--: | :--: |
 | Text Input Basic Support | ✅ | |
-| IME Basic Support | ❌ | Uses synchronization with `HTMLInputElement` |
+| IME Basic Support | ❌ | Uses Synchronization with `HTMLInputElement` |
 | IME Candidate | 🚫 | |
 | Text-To-Speech | ❌ | |
 
@@ -82,6 +85,6 @@
 | :--: | :--: | :--: |
 | Notification | ❌ | |
 | MessageBox | 🚧 | Just Calls `window.alert` or `window.confirm` |
-| ClipBoard | ❌ | |
+| ClipBoard | ❌ | Only Support Copy or Paste Texts |
 | Network | ❌ | Depends on **WebSocket**, which not supports P2P communication. |
 | Siv3D Scripts | ✅ | |
