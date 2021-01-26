@@ -49,8 +49,8 @@
 | Multi-touch | ✅ | Supports as Mouse Emulation |
 | GamePad | ✅ | No Support for POV |
 | XInput | 🚫 | |
-| JoyCon | 🚫 | |
-| ProCon | 🚫 | |
+| JoyCon | ❌ | |
+| ProCon | ❌ | |
 
 # HW Features
 
