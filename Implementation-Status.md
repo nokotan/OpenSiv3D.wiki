@@ -88,3 +88,5 @@
 | ClipBoard | ❌ | Only Support Copy or Paste Texts |
 | Network | ❌ | Depends on **WebSocket**, which not supports P2P communication. |
 | Siv3D Scripts | ✅ | |
+| ChildProcess | ❌ | |
+| NLP | ❌ | Depends ChildProcess Support |
