@@ -67,7 +67,7 @@
 | :--: | :--: | :--: |
 | On-Memory Files ([MEMFS](https://emscripten.org/docs/api_reference/Filesystem-API.html#filesystem-api-idbfs)) | ✅ | Restricts: Flushed All Files on Reload (Web Extension) |
 | [Indexed DataBase](https://developer.mozilla.org/ja/docs/Web/API/IndexedDB_API) ([IDBFS](https://emscripten.org/docs/api_reference/Filesystem-API.html#filesystem-api-idbfs)) | ❌ | |
-| File Dialogs | 🚧 | |
+| File Dialogs | 🚧 | Use functions in namespace `s3d::Platform::Web::Dialog` |
 | File Drag & Drop | ✅ | |
 
 # Text Input/Output
@@ -85,7 +85,7 @@
 | :--: | :--: | :--: |
 | Notification | ❌ | |
 | MessageBox | ✅ | Just Calls `window.alert` or `window.confirm` |
-| ClipBoard | ❌ | Only Support Copy or Paste Texts |
+| ClipBoard | 🚧 | Only Support Copy or Paste Texts; Use GetText in namespace `s3d::Platform::Web::Clipboard` instead of `Clipboard::GetText` |
 | Network | ❌ | Depends on **WebSocket**, which not supports P2P communication. |
 | Siv3D Scripts | ✅ | |
 | ChildProcess | ❌ | |
