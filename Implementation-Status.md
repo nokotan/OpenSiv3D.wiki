@@ -16,7 +16,7 @@
 
 | Format Name | Status | Remarks |
 | :--: | :--: | :--: |
-| Bitmap | ❔ | |
+| Bitmap | ✅ | |
 | PNG | ✅ | |
 | Jpeg | ✅ | Also supports **libturbojpeg** |
 | GIF | ❌ | |
