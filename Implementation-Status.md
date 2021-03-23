@@ -75,7 +75,7 @@
 | Feature Name | Status | Remarks |
 | :--: | :--: | :--: |
 | Text Input Basic Support | ✅ | |
-| IME Basic Support | ❌ | Uses Synchronization with `HTMLInputElement` |
+| IME Basic Support | 🚧 | Uses Synchronization with `HTMLInputElement` |
 | IME Candidate | 🚫 | |
 | Text-To-Speech | ❌ | |
 
