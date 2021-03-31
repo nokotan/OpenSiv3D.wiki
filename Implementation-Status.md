@@ -19,7 +19,8 @@
 | Bitmap | ✅ | |
 | PNG | ✅ | |
 | Jpeg | ✅ | Also supports **libturbojpeg** |
-| GIF | ❌ | |
+| GIF | 🚧 | |
+| WebP | 🚧 | |
 
 ## Fonts
 
@@ -27,7 +28,7 @@
 | :--: | :--: | :--: |
 | Embedded Font | ✅ | |
 | Emoji | ✅ | |
-| System Fonts | 🚫 | |
+| System Fonts | ❌ | |
 
 # Audio
 
